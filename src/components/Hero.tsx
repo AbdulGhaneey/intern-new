@@ -82,7 +82,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="bg-white border border-gray-200 rounded-2xl shadow-md overflow-hidden flex flex-col md:flex-row items-center transform transition duration-300 hover:-translate-y-2 hover:shadow-xl"
+              className="bg-background text-foreground border border-gray-200 dark:border-gray-700 rounded-2xl shadow-md overflow-hidden flex flex-col md:flex-row items-center transform transition duration-300 hover:-translate-y-2 hover:shadow-xl"
             >
               <img
                 src={slide.image}
@@ -90,7 +90,7 @@ export default function Hero() {
                 className="w-full md:w-1/2 h-64 object-cover"
               />
               <div className="p-8 flex-1 flex flex-col justify-center items-start">
-                <h2 className="text-3xl font-bold mb-4 text-gray-900">
+                <h2 className="text-3xl font-bold mb-4 text-foreground">
                   {slide.title}
                 </h2>
                 <p className="text-gray-600 mb-6">{slide.description}</p>

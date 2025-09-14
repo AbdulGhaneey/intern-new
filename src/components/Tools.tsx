@@ -79,7 +79,7 @@ export default function Tools() {
 				whileInView={{ opacity: 1, y: 0 }}
 				transition={{ duration: 0.6 }}
 				viewport={{ once: true }}
-				className="text-3xl font-bold mb-6 text-gray-900"
+				className="text-3xl font-bold mb-6 text-foreground"
 			>
 				Our Tools
 			</motion.h2>
@@ -119,10 +119,10 @@ export default function Tools() {
 							transition={{ duration: 0.6, ease: "easeOut" }}
 							whileHover={{ scale: 1.05 }}
 							whileTap={{ scale: 0.98 }}
-							className="p-4 rounded-lg border border-gray-200 bg-white shadow-sm hover:shadow-lg transition flex flex-col items-center"
+							className="p-4 rounded-lg border border-gray-200 dark:border-gray-700 bg-background text-foreground shadow-sm hover:shadow-lg transition flex flex-col items-center"
 						>
 							<Icon className="w-8 h-8 text-blue-600 mb-3" />
-							<h3 className="text-lg font-semibold mb-1 text-gray-900">
+							<h3 className="text-lg font-semibold mb-1 text-foreground">
 								{tool.title}
 							</h3>
 							<p className="text-gray-600 text-xs mb-3">

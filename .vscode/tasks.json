@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Check HTML dark class",
+			"type": "shell",
+			"command": "echo \"Inspecting if 'dark' class is applied to <html> element\"",
+			"args": [],
+			"isBackground": false
+		}
+	]
+}
